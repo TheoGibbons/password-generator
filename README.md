@@ -30,3 +30,4 @@ https://github.com/TheoGibbons/password-generator
 ## Files
 
 - `index.html` - app markup, styling, and JavaScript
+- `favicon.svg` - app icon

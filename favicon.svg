@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Password generator">
+  <rect width="64" height="64" rx="14" fill="#2563eb"/>
+  <path d="M22 30v-8a10 10 0 0 1 20 0v8" fill="none" stroke="#f9fafb" stroke-width="6" stroke-linecap="round"/>
+  <rect x="14" y="30" width="36" height="24" rx="6" fill="#f9fafb"/>
+  <g fill="#2563eb">
+    <circle cx="22.5" cy="42" r="3.5"/>
+    <circle cx="32" cy="42" r="3.5"/>
+    <circle cx="41.5" cy="42" r="3.5"/>
+  </g>
+</svg>
