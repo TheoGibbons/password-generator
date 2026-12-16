@@ -2,11 +2,13 @@
 
 Simple single-page HTML and JavaScript password generator.
 
-# GIT
-https://github.com/TheoGibbons/password-generator
+## Use it
 
-# Demo
-[https://theogibbons.github.io/password-generator/index.html](https://theogibbons.github.io/password-generator/index.html)
+[theogibbons.github.io/password-generator](https://theogibbons.github.io/password-generator/) — the generator
+
+## Repo
+
+https://github.com/TheoGibbons/password-generator
 
 ## Features
 
